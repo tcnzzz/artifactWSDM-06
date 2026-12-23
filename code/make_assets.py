@@ -16,6 +16,7 @@ import pandas as pd  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import fairlib  # noqa: E402
 import reporting_checks  # noqa: E402
 import writing_revision  # noqa: E402
 
@@ -778,6 +779,13 @@ emit("head-l70-input", f"{_paired_input('llama3.3:70b', 'ml1m'):.1f}")
 emit("head-l70-violated", pct(_l70.violation))
 emit("head-l70-violated-n", int(_l70.n_violated))
 emit("head-l70-caught", _detected_counts("llama3.3:70b", "ml1m")[0])
+_l70_r = _CHK[(_CHK.model == "llama3.3:70b") & (_CHK.dataset == "ml1m")
+              & (_CHK.cell == "base") & _CHK.valid & _CHK.feasible]
+_l70_v = _l70_r.violated.astype(bool)
+emit("head-l70-n", len(_l70_r))
+emit("head-l70-claims", int((_l70_r.claim == True).sum()))  # noqa: E712
+emit("head-l70-falseassurances", int((_l70_v & (_l70_r.claim == True)).sum()))  # noqa: E712
+emit("head-l70-falsealarms", int(((~_l70_v) & (_l70_r.claim == False)).sum()))  # noqa: E712
 emit("head-q3-input", f"{_paired_input('qwen3:8b', 'ml1m'):.1f}")
 
 for x, name in zip(writing_revision.one_sided_rates(ROWS), ("qwen", "llama", "gemma")):
@@ -864,8 +872,24 @@ for m in _ALL7:
     _cs = _CHK[(_CHK.model == m) & (_CHK.dataset == "ml1m") & (_CHK.cell == "base") & _CHK.sid.isin(_common7)]
     emit(f"head-common7-{SHORT[m]}", pct(_cs.violated.astype(float).mean()))
 
+# Relevance--group association on the default slates (k=10, G=2), and the
+# spread of mean input-to-output nDCG changes across the ten default cells.
+for _ds, _fn in (("ml1m", "slates_ml1m.json"), ("mind", "slates_mind.json")):
+    _sl = {s["sid"]: s for s in json.load(open(os.path.join(ROOT, "data", _fn), encoding="utf-8"))}
+    _sids = _CHK[(_CHK.model == "qwen2.5:7b") & (_CHK.dataset == _ds) & (_CHK.cell == "base")
+                 & _CHK.valid & _CHK.feasible].sid
+    _gs, _ss = [], []
+    for _sid in _sids:
+        for _it in _sl[_sid]["items"][:10]:
+            _gs.append(fairlib.group_of(_it, _ds, 2))
+            _ss.append(_it["score"])
+    emit(f"head-rel-r-{_ds}", f"{np.corrcoef(_gs, _ss)[0, 1]:.3f}")
+
 _BASE10 = [(ds, m) for ds in ("ml1m", "mind") for m in MODELS] + [("ml1m", m) for m in STRONG if m != "qwen2.5:7b-fp16"]
 _b_rows = [get(m, ds, "base") for ds, m in _BASE10]
+_nd_deltas = [x.ndcg_minus_basendcg for x in _b_rows]
+emit("head-ndcg-delta-min", pts(min(_nd_deltas)))
+emit("head-ndcg-delta-max", pts(max(_nd_deltas)))
 emit("head-repair-ms-min", f"{min(x.repair_ms_median for x in _b_rows):.0f}")
 emit("head-repair-ms-max", f"{max(x.repair_ms_median for x in _b_rows):.0f}")
 emit("head-mind-repair-n", int(get("qwen2.5:7b", "mind", "base").n_with_label))
