@@ -70,14 +70,14 @@ head-fb-qwen-final-violations,128,generated/numbers.tex,code/make_assets.py,830,
 head-fb-qwen-first-failinvalid,82.0,generated/numbers.tex,code/make_assets.py,826,sections/03-results.tex:52
 head-gemma-prob-n,"3,999",generated/numbers.tex,code/make_assets.py,775,sections/02-setup.tex:43
 head-infeasible-n,276,generated/numbers.tex,code/make_assets.py,771,sections/03-results.tex:17
-head-l70-caught,1,generated/numbers.tex,code/make_assets.py,781,sections/03-results.tex:15
+head-l70-caught,1,generated/numbers.tex,code/make_assets.py,781,sections/02-setup.tex:25;sections/03-results.tex:15
 head-l70-claims,138,generated/numbers.tex,code/make_assets.py,786,sections/02-setup.tex:25;sections/03-results.tex:15
 head-l70-falsealarms,1,generated/numbers.tex,code/make_assets.py,788,sections/02-setup.tex:25;sections/03-results.tex:15
 head-l70-falseassurances,70,generated/numbers.tex,code/make_assets.py,787,sections/02-setup.tex:25;sections/03-results.tex:15
 head-l70-input,74.3,generated/numbers.tex,code/make_assets.py,778,sections/03-results.tex:15
 head-l70-n,140,generated/numbers.tex,code/make_assets.py,785,sections/02-setup.tex:25;sections/03-results.tex:15
 head-l70-violated,50.7,generated/numbers.tex,code/make_assets.py,779,sections/03-results.tex:15
-head-l70-violated-n,71,generated/numbers.tex,code/make_assets.py,780,sections/03-results.tex:15
+head-l70-violated-n,71,generated/numbers.tex,code/make_assets.py,780,sections/02-setup.tex:25;sections/03-results.tex:15
 head-llama-prob-n,"3,981",generated/numbers.tex,code/make_assets.py,775,sections/02-setup.tex:43
 head-mind-input,70.3,generated/numbers.tex,code/make_assets.py,843,sections/00-abstract.tex:1
 head-mind-repair-n,51,generated/numbers.tex,code/make_assets.py,895,sections/03-results.tex:54
