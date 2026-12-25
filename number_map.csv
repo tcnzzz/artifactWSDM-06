@@ -11,8 +11,8 @@ gemma-mind-base-ndcg,0.490,generated/numbers.tex,code/make_assets.py,141,section
 gemma-mind-base-nfixed,25,generated/numbers.tex,code/make_assets.py,155,sections/03-results.tex:13
 gemma-mind-base-nvalid,185,generated/numbers.tex,code/make_assets.py,155,sections/03-results.tex:13
 gemma-mind-base-nviolated,137,generated/numbers.tex,code/make_assets.py,155,sections/03-results.tex:13
-gemma-mind-base-pdiff,+3.8,generated/numbers.tex,code/make_assets.py,365,sections/03-results.tex:13
-gemma-mind-base-pdiff-ci,"[$-$3.8, +11.9]",generated/numbers.tex,code/make_assets.py,366,sections/03-results.tex:13
+gemma-mind-base-pdiff,+3.8,generated/numbers.tex,code/make_assets.py,365,sections/00-abstract.tex:1;sections/03-results.tex:13
+gemma-mind-base-pdiff-ci,"[$-$3.8, +11.9]",generated/numbers.tex,code/make_assets.py,366,sections/00-abstract.tex:1;sections/03-results.tex:13
 gemma-ml1m-base-ndcg,0.575,generated/numbers.tex,code/make_assets.py,141,sections/03-results.tex:13
 gemma-ml1m-reason-auroctok,0.55,generated/numbers.tex,code/make_assets.py,150,sections/03-results.tex:37
 head-allgroups-gemma,77.8,generated/numbers.tex,code/make_assets.py,793,sections/03-results.tex:37
@@ -94,11 +94,11 @@ head-proj-gain-all-min,+0.001,generated/numbers.tex,code/make_assets.py,900,sect
 head-proj-gain-ci,"[0.004, 0.024]",generated/numbers.tex,code/make_assets.py,838,sections/03-results.tex:54
 head-proj-gain-mind-max,+0.012,generated/numbers.tex,code/make_assets.py,898,sections/03-results.tex:54
 head-proj-gain-mind-min,+0.009,generated/numbers.tex,code/make_assets.py,897,sections/03-results.tex:54
-head-q3-attempted,112,generated/numbers.tex,code/make_assets.py,767,sections/02-setup.tex:39;sections/03-results.tex:17;sections/06-conclusion.tex:2
+head-q3-attempted,112,generated/numbers.tex,code/make_assets.py,767,sections/02-setup.tex:39;sections/03-results.tex:15;sections/03-results.tex:15;sections/03-results.tex:17;sections/03-results.tex:17;sections/06-conclusion.tex:2
 head-q3-caught,2,generated/numbers.tex,code/make_assets.py,753,sections/00-abstract.tex:1;sections/01-introduction.tex:15;sections/03-results.tex:15
 head-q3-caught-displayed,2,generated/numbers.tex,code/make_assets.py,757,sections/00-abstract.tex:1;sections/01-introduction.tex:15;sections/03-results.tex:17
 head-q3-changed,9,generated/numbers.tex,code/make_assets.py,759,sections/03-results.tex:17
-head-q3-claimfalse,12,generated/numbers.tex,code/make_assets.py,754,sections/03-results.tex:15;sections/06-conclusion.tex:4
+head-q3-claimfalse,12,generated/numbers.tex,code/make_assets.py,754,sections/03-results.tex:15;sections/03-results.tex:15;sections/06-conclusion.tex:4
 head-q3-claimfalse-displayed,3,generated/numbers.tex,code/make_assets.py,758,sections/03-results.tex:17;sections/06-conclusion.tex:4
 head-q3-claims,96,generated/numbers.tex,code/make_assets.py,755,sections/03-results.tex:15;sections/03-results.tex:17
 head-q3-failinvalid-displayed,17.0,generated/numbers.tex,code/make_assets.py,769,sections/03-results.tex:17
@@ -106,14 +106,14 @@ head-q3-failinvalid-displayed-n,19,generated/numbers.tex,code/make_assets.py,770
 head-q3-falseassurance,12.5,generated/numbers.tex,code/make_assets.py,764,sections/03-results.tex:15
 head-q3-falseassurance-displayed,3.1,generated/numbers.tex,code/make_assets.py,765,sections/03-results.tex:17
 head-q3-input,69.4,generated/numbers.tex,code/make_assets.py,789,sections/03-results.tex:15;sections/03-results.tex:15
-head-q3-invalid,14,generated/numbers.tex,code/make_assets.py,768,sections/03-results.tex:15;sections/03-results.tex:15
+head-q3-invalid,14,generated/numbers.tex,code/make_assets.py,768,sections/03-results.tex:15;sections/03-results.tex:15;sections/03-results.tex:15;sections/03-results.tex:17
 head-q3-invalid-binding,13,generated/numbers.tex,code/make_assets.py,855,sections/03-results.tex:15
 head-q3-invalid-binding-pct,92.9,generated/numbers.tex,code/make_assets.py,856,sections/03-results.tex:15
 head-q3-invalid-maxtok,10,generated/numbers.tex,code/make_assets.py,859,sections/03-results.tex:15
-head-q3-n,98,generated/numbers.tex,code/make_assets.py,751,sections/00-abstract.tex:1
+head-q3-n,98,generated/numbers.tex,code/make_assets.py,751,sections/00-abstract.tex:1;sections/03-results.tex:15
 head-q3-recall,14.3,generated/numbers.tex,code/make_assets.py,763,sections/03-results.tex:15
-head-q3-violated,14,generated/numbers.tex,code/make_assets.py,752,sections/00-abstract.tex:1;sections/01-introduction.tex:15;sections/03-results.tex:15;sections/06-conclusion.tex:4
-head-q3-violated-displayed,5,generated/numbers.tex,code/make_assets.py,756,sections/00-abstract.tex:1;sections/01-introduction.tex:15;sections/03-results.tex:17;sections/06-conclusion.tex:4
+head-q3-violated,14,generated/numbers.tex,code/make_assets.py,752,sections/00-abstract.tex:1;sections/01-introduction.tex:15;sections/03-results.tex:15;sections/03-results.tex:15;sections/03-results.tex:15;sections/06-conclusion.tex:4
+head-q3-violated-displayed,5,generated/numbers.tex,code/make_assets.py,756,sections/00-abstract.tex:1;sections/01-introduction.tex:15;sections/03-results.tex:17;sections/03-results.tex:17;sections/06-conclusion.tex:4
 head-qwen-prob-n,"3,980",generated/numbers.tex,code/make_assets.py,775,sections/02-setup.tex:43
 head-reason-gemma-caught,5,generated/numbers.tex,code/make_assets.py,851,sections/03-results.tex:37
 head-reason-gemma-claimscompliant,177,generated/numbers.tex,code/make_assets.py,851,sections/03-results.tex:37
